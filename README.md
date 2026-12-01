@@ -29,8 +29,8 @@ The platform provides an integrated suite of analytical tools:
 ### 2. Installation & Running
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/pollachi-coconut-data-viz.git
-cd pollachi-coconut-data-viz
+git clone https://github.com/munirajlogith-cmd/pollachi-coconut-datamodel.git
+cd pollachi-coconut-datamodel
 
 # Start the server (Option A: npm)
 npm install
